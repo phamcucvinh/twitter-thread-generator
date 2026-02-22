@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/twitter-thread-generator/precache-manifest.324e27be27dfd7eaba71a654c5478459.js"
+  "/twitter-thread-generator/precache-manifest.9c9b99b7680576f3cce608d34eef6574.js"
 );
 
 self.addEventListener('message', (event) => {

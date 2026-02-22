@@ -1,10 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "8e475611ed069747ddd7d577439329fc",
+    "revision": "17dad8afe0796ce10cb93b1ccca35abf",
     "url": "/twitter-thread-generator/index.html"
   },
   {
-    "revision": "947c34b8e306f77aa9f9",
+    "revision": "ca2fb9f294533778a9d2",
     "url": "/twitter-thread-generator/static/css/main.1bb75b1b.chunk.css"
   },
   {
@@ -12,8 +12,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/twitter-thread-generator/static/js/2.464b8f61.chunk.js"
   },
   {
-    "revision": "947c34b8e306f77aa9f9",
-    "url": "/twitter-thread-generator/static/js/main.604e44df.chunk.js"
+    "revision": "ca2fb9f294533778a9d2",
+    "url": "/twitter-thread-generator/static/js/main.b388074f.chunk.js"
   },
   {
     "revision": "efc49d812c8141bbac74",
